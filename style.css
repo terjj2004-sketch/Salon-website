@@ -1,0 +1,505 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #F5F5F0;
+  margin: 0;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background-color: #EFE9E3;
+  padding: 15px;
+}
+
+nav a {
+  color: #333;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a.active {
+  border-bottom: 2px solid #a67b5b;
+}
+
+.hero {
+  padding: 100px 20px;
+  background-color: #F5F5F0;
+}
+
+/* الزر */
+.book-btn {
+  background-color: #c7a17a;
+  color: white;
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-size: 16px;
+  display: inline-block;
+  margin-top: 15px;
+
+}
+
+.book-btn:hover{ 
+  background-color: #b08b65;
+}            
+  transition: 0.3s;            /* تأثير عند المرور */
+}
+
+.book-btn:hover {
+  background-color: #B6AE9F;   /* لون أغمق عند المرور */
+}
+
+
+.salon-section {
+  display: flex; /* يجعل الصورة والنص بجانب بعض */
+  align-items: center; /* يوازنهم عموديًا */
+  justify-content: center;
+  padding: 60px 10%;
+  gap: 60px; /* مسافة بين الصورة والكتابة */
+}
+
+/* الصورة */
+.salon-image img {
+  width: 280px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 140px 140px 0 0; /* يعطي شكل القوس */
+}
+
+/* النص */
+.salon-text {
+  max-width: 400px;
+}
+
+.salon-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.salon-text p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+
+footer {
+  background-color: #EFE9E3;
+  padding: 15px;
+}
+
+/* ---------- about us ---------- */
+
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px; /* مسافة بين الصورة والكلام */
+  padding: 50px;
+}
+
+
+
+.about-section img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%; /* يخلي الصورة دائرية */
+  object-fit: cover; /* يخلي الصورة ما تتشوه */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #333; /* لون جميل يناسب الصالون */
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* ---------- Products ---------- */
+..products {
+  text-align: center;
+  padding: 50px 10%;
+  background-color: #fffaf4;
+}
+
+.products h2 {
+  color: #3a2d2d;
+  margin-bottom: 30px;
+}
+
+/* الصف */
+.product-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap; /* يخليها متجاوبة في الجوال */
+}
+
+/* البطاقة */
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #e3d8ce;
+  border-radius: 10px;
+  width: 250px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* الصورة */
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* اسم المنتج */
+.product-card h3 {
+  margin: 15px 0 5px;
+  color: #2e2a28;
+  font-size: 18px;
+}
+
+/* السعر */
+.price {
+  color: #b27c54;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* الزر */
+.add-btn {
+  background-color: #c7a17a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #b08b65;
+}
+
+body product.html {
+    text-align: center;
+    display: flex;
+    flex-direction:;
+    align-items: center;
+    color: #a89078;
+}
+
+oot product.html {
+    --bg: #3e382c;
+    --accent: #cdb79a;
+    --muted: #7a7a7a;
+    --shadow: 0 6px 20px rgba(20, 20, 20, 0.08);
+    --radius: 12px;
+    --gap: 36px;
+}
+
+•⁠ ⁠ {
+    box-sizing: border-box;
+}
+
+body product.html {
+    margin: 0;
+    font-family: "Helvetica Neue", Arial, Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: #796558;
+    padding: 27px;
+    background-color:#f3f1ee
+}
+
+/* ====== Services Section ====== */
+.services {
+ text-align: center;
+  padding: 50px 10%;
+  text-align: center;
+    
+}
+
+.service-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.service-item {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  width: 250px; /* حجم كل مربع */
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.service-item img {
+  width: 100%;
+  height: 200px; /* نفس الارتفاع لكل الصور */
+  object-fit: cover; /* يضمن أن الصورة ما تنضغط */
+  border-bottom: 2px solid #f3d0ff;
+}
+
+.service-item h3 {
+  margin: 15px 0;
+  font-size: 18px;
+  color: #333;
+}
+/* تأثير جميل عند مرور الماوس */
+.service-item {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid #f3d0ff;
+  transition: transform 0.4s ease;
+}
+
+.service-item:hover img {
+  transform: scale(1.08);
+}
+/* معلومات التواصل فقط */
+ .info-btn {
+    text-align: center;    
+    display: block;           
+    margin: 0 auto;           /* يوسّط الزر في الصفحة */
+    width: 80%;
+    padding: 20px;
+    font-size: 18px;
+    background-color: #EFE9E3;
+    border: none;
+    border-radius: 10px;
+    line-height: 1.8;
+    cursor: default;
+	.contact button,
+}
+
+.contact button,
+.contact .info-btn {
+    text-align: center !important;   /* يجبر النص يكون بالنص */
+    display: block;
+    margin: 0 auto;
+    width: 80%;
+}
+
+/* ----------Book Now---------- */
+
+body Book Now.html {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffaf7;
+  margin: 0;
+  padding: 0;
+}
+
+.book-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.book-container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+}
+
+.book-container h2 {
+  color: #c19775;
+  margin-bottom: 10px;
+}
+
+.book-container p {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.book-form label {
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+}
+
+.book-form input, 
+.book-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.book-form button {
+  background-color: #c19775;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-form button:hover {
+  background-color: #a87c5f;
+}
+
+.info-btn {
+  display: block;
+  width: 90%;
+  margin: 20px auto;
+  padding: 18px;
+  font-size: 17px;
+  background-color: #f5e8e8;
+  border: 2px solid #c6a6a6;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  line-height: 1.8;
+  color: #333;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.info-btn:hover {
+  background-color: #e9d6d6;
+}
+
+.appointment-history {
+  max-width: 900px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.appointment-history h2 {
+  margin-bottom: 10px;
+}
+
+.appointment-history p {
+  margin-bottom: 25px;
+}
+
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #EFE9E3;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.appointments-table th,
+.appointments-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.appointments-table thead {
+  background-color: #d5bebe;
+  font-weight: bold;
+}
+
+.appointments-table tr:last-child td {
+  border-bottom: none;
+}
+
+.appointments-table tr:nth-child(even) {
+  background-color: #f5eeea;
+}
+
+.appointments-table td:nth-child(6) { /* ستون الحالة */
+  font-weight: 600;
+}
+
+/* ❤️ Animation Hearts After Booking */
+.hearts {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 30px;
+  animation: floatUp 2s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -200px);
+  }
+}
+
+/* Popup Styles */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 25px;
+  width: 300px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  animation: fadeIn 0.4s ease;
+}
+
+.close {
+  float: right;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

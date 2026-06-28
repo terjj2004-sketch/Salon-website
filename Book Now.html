@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L’AMOUR SALON</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>L’AMOUR SALON</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about us.html">About us</a>
+      <a href="services.html">Services</a>
+      <a href="product.html">product</a>
+	  <a href="appointment.html">Appointment</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="book-section">
+    <div class="book-container">
+      <h2>Book Your Appointment</h2>
+      <p>Choose your service and preferred time we’ll make sure you leave glowing!</p>
+
+      <form class="book-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="+966 5xxxxxxx" required>
+
+        <label for="service">Select Service</label>
+        <select id="service" required>
+          <option value="">-- Choose a Service --</option>
+          <option>Hair Style</option>
+          <option>Makeup</option>
+          <option>Nail Care & Pedicure</option>
+          <option>Facial Care & Mask</option>
+		  <option>Massage Sessions</option>
+		  <option>Hair Treatment</option>
+        </select>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+
+        <label for="time">Time</label>
+        <input type="time" id="time" required>
+
+        <button type="submit">Confirm Booking</button>
+      </form>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>L’AMOUR SALON.</p>
+  </footer>
+</body>
+</html>

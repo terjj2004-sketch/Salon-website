@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L’AMOUR SALON</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>L’AMOUR SALON</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about us.html">About us</a>
+      <a href="services.html">Services</a>
+      <a href="product.html" class="active">product</a>
+	  <a href="appointment.html">Appointment</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  
+  
+  <section class="products">
+    <h2>Our Products</h2>
+    
+    <div class="product-row">
+      
+      <div class="product-card">
+<img src="https://i.ibb.co/XxFywJYP/hair-product.jpg" alt="hair-product" border="0">        <h3>Hair treatment</h3>
+        <p class="price">200 SAR</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+<img src="https://i.ibb.co/jkJVMnb6/product1.jpg" alt="product1" border="0">        <h3>serum</h3>
+        <p class="price">90 SAR</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+<img src="https://i.ibb.co/RkgN3V5n/product-3.jpg" alt="product-3" border="0">        <h3>facial wash</h3>
+        <p class="price">100 SAR</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 🔹 أضف سكربت الجافا سكربت هنا -->
+  <script>
+    // نحدد كل أزرار Add to Cart
+    const buttons = document.querySelectorAll('.add-btn');
+
+    // نضيف حدث "click" لكل زر
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        alert('🛒 Added to cart!');
+      });
+    });
+  </script>
+<br>
+<br>
+<br>
+<br>
+<br>
+</body>
+
+  <footer>
+    <p>L’AMOUR SALON.</p>
+  </footer>
+</body>
+</html>

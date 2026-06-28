@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L’AMOUR SALON</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>L’AMOUR SALON</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about us.html">About us</a>
+      <a href="services.html">Services</a>
+      <a href="product.html">product</a>
+	  <a href="appointment.html" class="active">Appointment</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="appointment-history">
+    <h2>My Previous Appointments</h2>
+    <p>Here you can see all your previous bookings at L’AMOUR SALON.</p>
+<br>
+    <table class="appointments-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Date</th>
+          <th>Time</th>
+          <th>Service</th>
+          <th>Employee</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- عدلي البيانات اللي تحت زي ما تبين -->
+        <tr>
+          <td>1</td>
+          <td>2025-10-01</td>
+          <td>05:00 PM</td>
+          <td>Haircut</td>
+          <td>Sara</td>
+          <td>Completed</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>2025-10-10</td>
+          <td>07:30 PM</td>
+          <td>Makeup</td>
+          <td>Lama</td>
+          <td>Completed</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>2025-11-05</td>
+          <td>08:00 PM</td>
+          <td>Nails</td>
+          <td>Noura</td>
+          <td>Canceled</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+  <footer>
+    <p>L’AMOUR SALON.</p>
+  </footer>
+  <!-- Popup Box -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn" class="close">&times;</span>
+    <h3>Appointment Details</h3>
+    <p id="popupText"></p>
+  </div>
+</div>
+</body>
+</html>
